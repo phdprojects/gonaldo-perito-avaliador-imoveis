@@ -1,0 +1,947 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="Perito avaliador em Lisboa, Porto, Madeira (Funchal) e Açores (Ponta Delgada). Avaliação imobiliária com estatística sobre escrituras reais: crédito habitação, compra e venda, partilhas e heranças. Pede orçamento sem compromisso." />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Perito avaliador — Lisboa, Porto, Madeira e Açores | Gonaldo Manuel" />
+<meta property="og:description" content="Dados. Modelo. Decisão. Avaliação imobiliária fundamentada em transações reais, não em preços de anúncio. Lisboa, Porto, Funchal e Ponta Delgada." />
+<meta property="og:locale" content="pt_PT" />
+<link rel="icon" href="data:," />
+<title>Gonaldo Manuel Perito Avaliador de Imóveis</title>
+<style>
+  :root{
+    --ink:#1d1d1f; --grey:#6e6e73; --faint:#86868b;
+    --bg:#ffffff; --soft:#f5f5f7; --line:#d2d2d7;
+    --blue:#0066cc; --btn:#0071e3; --btn-hover:#0077ed;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-size:17px;line-height:1.47;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  a{color:var(--blue);text-decoration:none}
+  a:hover{text-decoration:underline}
+  :focus-visible{outline:2px solid var(--btn);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:1024px;margin:0 auto;padding:0 22px}
+  .chev::after{content:" ›";font-weight:400}
+
+  /* ---------- top navigation ---------- */
+  .nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,251,253,.82);
+    -webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);
+  }
+  .nav-in{max-width:1024px;margin:0 auto;padding:0 22px;height:48px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+  .logo{color:var(--ink);font-size:15px;font-weight:600;letter-spacing:-.01em;white-space:nowrap;padding:12px 0}
+  .logo:hover{text-decoration:none;opacity:.75}
+  .logo .code{font-weight:400;color:var(--grey);margin-right:2px}
+  .nav-links{display:flex;align-items:center;gap:34px}
+  .nav-links a{color:var(--ink);font-size:12px;letter-spacing:-.01em;padding:14px 0}
+  .nav-links a:hover{opacity:.7;text-decoration:none}
+  .nav-cta{
+    background:var(--btn);color:#fff!important;border-radius:980px;
+    padding:6px 14px!important;font-size:12px;line-height:1.33;
+  }
+  .nav-cta:hover{background:var(--btn-hover);opacity:1!important}
+  .burger{
+    display:none;background:none;border:0;cursor:pointer;padding:12px 4px;min-height:44px;min-width:44px;
+    flex-direction:column;justify-content:center;gap:7px;align-items:flex-end;
+  }
+  .burger span{display:block;width:18px;height:1.5px;background:var(--ink);transition:transform .25s ease,opacity .25s ease}
+  .burger[aria-expanded="true"] span:first-child{transform:translateY(4.25px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:last-child{transform:translateY(-4.25px) rotate(-45deg)}
+  .mobile-menu{display:none;padding:18px 22px 34px}
+  .mobile-menu.open{display:block}
+  .mobile-menu a{
+    display:block;color:var(--ink);font-size:28px;font-weight:600;letter-spacing:-.02em;
+    padding:11px 0;border-bottom:1px solid #e8e8ed;
+  }
+  .mobile-menu a:last-child{border-bottom:0}
+  .mobile-menu a:hover{text-decoration:none;opacity:.7}
+  @media(max-width:734px){
+    .nav-links{display:none}
+    .burger{display:flex}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{padding:64px 0 0}
+  .hero-top{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  h1{font-size:clamp(44px,8vw,80px);line-height:1.05;font-weight:700;letter-spacing:-.025em;margin:0}
+  .hero-call{font-size:17px;color:var(--ink);padding-bottom:10px;white-space:nowrap}
+  .hero-call a{color:var(--ink)}
+  .hero-call a:hover{color:var(--blue);text-decoration:none}
+  .hero-sub{font-size:clamp(19px,2.6vw,24px);line-height:1.35;letter-spacing:-.01em;color:var(--ink);max-width:32em;margin:22px 0 0}
+  .hero-sub .grey{color:var(--grey)}
+  .hero-actions{display:flex;align-items:center;gap:26px;flex-wrap:wrap;margin-top:26px}
+  .pill{
+    display:inline-flex;align-items:center;justify-content:center;
+    background:var(--btn);color:#fff;font-size:17px;line-height:1.2;
+    border-radius:980px;padding:12px 24px;min-height:48px;
+  }
+  .pill:hover{background:var(--btn-hover);text-decoration:none}
+  .hero-actions .link{font-size:17px;padding:12px 0;min-height:48px;display:inline-flex;align-items:center}
+  .trust{font-size:14px;color:var(--grey);margin:20px 0 0}
+  .trust .stars{color:var(--ink);letter-spacing:.1em}
+
+  /* category row, like the accessories strip */
+  .cats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:56px 0 0;padding:0;list-style:none}
+  .cats a{
+    display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;
+    color:var(--ink);font-size:14px;line-height:1.3;padding:14px 6px;border-radius:18px;min-height:44px;
+  }
+  .cats a:hover{background:var(--soft);text-decoration:none}
+  .cats svg{width:52px;height:52px;stroke:var(--ink);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+  @media(max-width:560px){
+    .cats{gap:2px;margin-top:44px}
+    .cats a{font-size:12.5px;padding:12px 2px}
+    .cats svg{width:42px;height:42px}
+  }
+
+  /* ---------- big rounded card ---------- */
+  .feature{padding:72px 0 0}
+  .feature-card{
+    background:var(--soft);border-radius:28px;overflow:hidden;
+    display:grid;
+  }
+  @media(min-width:820px){.feature-card{grid-template-columns:1fr 1.15fr}}
+  .feature-txt{padding:44px 40px}
+  @media(max-width:819px){.feature-txt{padding:36px 28px 8px}}
+  .feature-txt h2{font-size:clamp(28px,4vw,40px);line-height:1.12;font-weight:700;letter-spacing:-.02em;margin:0 0 14px}
+  .feature-txt p{color:var(--grey);font-size:17px;margin:0 0 18px;max-width:26em}
+  .feature-txt .link{font-size:17px}
+  .feature-fig{margin:0;padding:28px 28px 20px;display:flex;flex-direction:column;justify-content:center}
+  .feature-fig svg{width:100%;height:auto;display:block}
+  .feature-fig figcaption{font-size:12px;color:var(--faint);margin-top:8px}
+  .axis{stroke:#c7c7cc;stroke-width:1;fill:none}
+  .grid{stroke:#e8e8ed;stroke-width:1;fill:none}
+  .pt{fill:#aeaeb2}
+  .pt.out{fill:none;stroke:#c7c7cc;stroke-width:1.2}
+  .fit{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+  .band{fill:none;stroke:#aeaeb2;stroke-width:1.2;stroke-dasharray:4 5;stroke-linecap:round}
+  .chart-lab{font-size:12px;fill:var(--grey)}
+  #noiseChart .out,#noiseChart .fit,#noiseChart .band,#noiseChart .fit-note{transition:opacity .45s ease}
+  #noiseChart.clean .out{opacity:.12}
+  #noiseChart:not(.clean) .fit,#noiseChart:not(.clean) .band,#noiseChart:not(.clean) .fit-note{opacity:0}
+
+  /* ---------- sections ---------- */
+  section.block{padding:88px 0 0}
+  section.soft{background:var(--soft);margin-top:88px;padding:80px 0 84px}
+  h2.sec{font-size:clamp(32px,5vw,48px);line-height:1.1;font-weight:700;letter-spacing:-.022em;margin:0 0 14px;max-width:18em}
+  .sec-sub{font-size:19px;color:var(--grey);margin:0 0 44px;max-width:38em;line-height:1.45}
+
+  /* services */
+  .svc-grid{display:grid;gap:16px}
+  @media(min-width:760px){.svc-grid{grid-template-columns:1fr 1fr}}
+  .svc-card{background:#fff;border-radius:22px;padding:34px 32px;display:flex;flex-direction:column}
+  .svc-card h3{font-size:24px;line-height:1.2;font-weight:700;letter-spacing:-.015em;margin:0 0 10px}
+  .svc-card p{color:var(--grey);margin:0 0 22px;flex:1}
+  .svc-card .link{font-size:17px}
+
+  /* method */
+  .steps{display:grid;gap:36px 28px;margin:0;padding:0;list-style:none}
+  @media(min-width:820px){.steps{grid-template-columns:repeat(4,1fr)}}
+  @media(min-width:560px) and (max-width:819px){.steps{grid-template-columns:1fr 1fr}}
+  .steps .n{font-size:14px;color:var(--faint);display:block;margin-bottom:8px}
+  .steps h3{font-size:19px;font-weight:600;letter-spacing:-.01em;margin:0 0 6px}
+  .steps p{font-size:15px;color:var(--grey);margin:0;line-height:1.5}
+
+  .noise{margin-top:64px;display:grid;gap:36px;align-items:center}
+  @media(min-width:820px){.noise{grid-template-columns:.85fr 1.15fr;gap:56px}}
+  .noise h3{font-size:28px;line-height:1.15;font-weight:700;letter-spacing:-.018em;margin:0 0 12px}
+  .noise p{color:var(--grey);margin:0 0 24px}
+  .seg{display:inline-flex;background:#e8e8ed;border-radius:980px;padding:3px;gap:2px;flex-wrap:wrap}
+  .seg button{
+    border:0;background:transparent;font:inherit;font-size:14px;color:var(--ink);
+    padding:8px 18px;border-radius:980px;cursor:pointer;min-height:40px;
+  }
+  .seg button[aria-pressed="true"]{background:#1d1d1f;color:#fff}
+  .verdict{font-size:15px!important;color:var(--ink)!important;margin:18px 0 0!important}
+  .noise figure{margin:0}
+  .noise svg{width:100%;height:auto;display:block}
+
+  /* zones + about */
+  .duo{display:grid;gap:56px}
+  @media(min-width:820px){.duo{grid-template-columns:1fr 1fr;gap:72px}}
+  .duo h2.sec{font-size:clamp(28px,4vw,40px)}
+  .zone-list{list-style:none;margin:0;padding:0}
+  .zone-list li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid #e8e8ed;font-size:17px}
+  .zone-list li:first-child{border-top:1px solid #e8e8ed}
+  .zone-list .z{font-weight:600}
+  .zone-list .note{color:var(--faint);font-size:14px;text-align:right}
+  .small-note{font-size:14px;color:var(--grey);margin:16px 0 0}
+
+  /* local zones */
+  .local-list{margin:0;padding:0;list-style:none;border-top:1px solid #e8e8ed}
+  .local-list li{display:grid;gap:6px 40px;padding:30px 0;border-bottom:1px solid #e8e8ed;scroll-margin-top:72px}
+  @media(min-width:760px){.local-list li{grid-template-columns:1fr 1.6fr;align-items:start}}
+  .local-list h3{font-size:24px;line-height:1.2;font-weight:700;letter-spacing:-.015em;margin:0}
+  .local-list h3 .tag{font-size:13.5px;font-weight:400;color:var(--faint);display:block;margin-top:5px;letter-spacing:0}
+  .local-list p{color:var(--grey);margin:0 0 14px;font-size:15.5px;line-height:1.55}
+  .local-list .link{font-size:15.5px}
+  .about p{color:var(--grey);margin:0 0 16px}
+  .about p strong{color:var(--ink);font-weight:600}
+  .cred{list-style:none;margin:24px 0 0;padding:0}
+  .cred li{padding:13px 0;border-bottom:1px solid #e8e8ed;font-size:15px;color:var(--grey)}
+  .cred li:first-child{border-top:1px solid #e8e8ed}
+  .cred strong{color:var(--ink);font-weight:600}
+
+  /* start */
+  .start{display:grid;gap:16px}
+  @media(min-width:760px){.start{grid-template-columns:repeat(3,1fr)}}
+  .start .card{background:var(--soft);border-radius:22px;padding:32px 30px}
+  .start .n{font-size:14px;color:var(--faint);display:block;margin-bottom:10px}
+  .start h3{font-size:21px;font-weight:700;letter-spacing:-.015em;margin:0 0 8px}
+  .start p{color:var(--grey);font-size:15.5px;margin:0;line-height:1.5}
+
+  /* final */
+  .final{padding:104px 0 110px;text-align:center}
+  .final h2{font-size:clamp(36px,6vw,56px);line-height:1.08;font-weight:700;letter-spacing:-.025em;margin:0 auto 16px;max-width:15em}
+  .final p{font-size:19px;color:var(--grey);max-width:32em;margin:0 auto 30px;line-height:1.45}
+  .final .hero-actions{justify-content:center;margin-top:0}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--soft);color:var(--grey);font-size:12px;line-height:1.45;padding:24px 0 110px}
+  @media(min-width:760px){footer{padding-bottom:32px}}
+  .foot-notes{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:8px}
+  .foot-notes p{margin:0 0 10px}
+  .foot-acc details{border-bottom:1px solid var(--line)}
+  .foot-acc summary{
+    cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;
+    padding:14px 0;color:var(--ink);font-size:13px;min-height:44px;
+  }
+  .foot-acc summary::-webkit-details-marker{display:none}
+  .foot-acc summary .chev-icon{color:var(--grey);font-size:15px;transition:transform .25s ease;flex:none}
+  .foot-acc details[open] summary .chev-icon{transform:rotate(180deg)}
+  .foot-acc .acc-body{padding:2px 0 18px}
+  .foot-acc .acc-body a{display:block;color:var(--grey);padding:7px 0;font-size:12.5px}
+  .foot-acc .acc-body a:hover{color:var(--ink);text-decoration:underline}
+  .foot-acc .acc-body p{margin:0 0 10px;max-width:52em}
+  .foot-contact{padding:20px 0;border-bottom:1px solid var(--line)}
+  .foot-contact a{color:var(--blue)}
+  .foot-legal{padding-top:18px;display:grid;gap:8px}
+  @media(min-width:760px){
+    .foot-legal{grid-template-columns:auto 1fr auto;gap:8px 28px;align-items:baseline}
+  }
+  .foot-legal .links a{color:var(--grey)}
+  .foot-legal .links a:hover{color:var(--ink);text-decoration:underline}
+  .foot-legal .sep{color:var(--line);margin:0 7px}
+
+  /* proof strip */
+  .proof{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 20px;margin:52px 0 0;padding:28px 0 0;border-top:1px solid #e8e8ed;list-style:none}
+  @media(min-width:760px){.proof{grid-template-columns:repeat(4,1fr)}}
+  .proof .big{font-size:32px;font-weight:700;letter-spacing:-.02em;line-height:1.1;display:block}
+  .proof .lab{font-size:13.5px;color:var(--grey);line-height:1.4;display:block;margin-top:4px}
+
+  /* quick qualifier */
+  .qual{background:var(--soft);border-radius:28px;padding:40px 36px}
+  @media(max-width:640px){.qual{padding:32px 24px}}
+  .qual h2{font-size:clamp(28px,4vw,40px);line-height:1.12;font-weight:700;letter-spacing:-.02em;margin:0 0 10px}
+  .qual .sub{color:var(--grey);margin:0 0 30px;max-width:36em}
+  .q-group{margin:0 0 24px;border:0;padding:0}
+  .q-group legend{font-size:14px;font-weight:600;margin-bottom:12px;padding:0}
+  .chips{display:flex;flex-wrap:wrap;gap:9px}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink);font:inherit;font-size:15px;
+    padding:10px 18px;border-radius:980px;cursor:pointer;min-height:44px;
+  }
+  .chip:hover{border-color:#aeaeb2}
+  .chip[aria-pressed="true"]{background:#1d1d1f;border-color:#1d1d1f;color:#fff}
+  .qual-foot{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-top:6px;padding-top:26px;border-top:1px solid #e0e0e5}
+  .qual-sum{font-size:14.5px;color:var(--grey);margin:0;flex:1;min-width:220px}
+  .qual-sum strong{color:var(--ink);font-weight:600}
+
+  /* comparison rows */
+  .compare{margin:0;padding:0;list-style:none;border-top:1px solid #e8e8ed}
+  .compare li{display:grid;gap:4px 32px;padding:24px 0;border-bottom:1px solid #e8e8ed}
+  @media(min-width:760px){.compare li{grid-template-columns:1fr 1.6fr;align-items:baseline}}
+  .compare h3{font-size:20px;font-weight:700;letter-spacing:-.015em;margin:0}
+  .compare h3 .tag{font-size:13px;font-weight:400;color:var(--faint);display:block;margin-top:3px;letter-spacing:0}
+  .compare p{color:var(--grey);margin:0;font-size:15.5px;line-height:1.55}
+  .compare li.best h3{color:var(--ink)}
+  .compare li.best p{color:var(--ink)}
+
+  /* typical situations */
+  .cases{display:grid;gap:16px}
+  @media(min-width:820px){.cases{grid-template-columns:repeat(3,1fr)}}
+  .case{background:var(--soft);border-radius:22px;padding:30px 28px;display:flex;flex-direction:column}
+  .case .eq{font-size:15px;color:var(--faint);margin:0 0 12px}
+  .case h3{font-size:21px;line-height:1.2;font-weight:700;letter-spacing:-.015em;margin:0 0 10px}
+  .case p{color:var(--grey);font-size:15.5px;margin:0 0 20px;flex:1;line-height:1.55}
+  .case .link{font-size:15.5px}
+
+  /* interval demo */
+  .interval{margin-top:64px;display:grid;gap:28px;align-items:center}
+  @media(min-width:820px){.interval{grid-template-columns:.85fr 1.15fr;gap:56px}}
+  .interval h3{font-size:28px;line-height:1.15;font-weight:700;letter-spacing:-.018em;margin:0 0 12px}
+  .interval p{color:var(--grey);margin:0 0 20px}
+  .interval label{font-size:14px;font-weight:600;display:block;margin-bottom:10px}
+  .interval input[type="range"]{width:100%;accent-color:#1d1d1f;min-height:44px;margin:0}
+  .int-track{position:relative;height:64px;border-bottom:1px solid #c7c7cc}
+  .int-band{
+    position:absolute;top:18px;height:14px;border-radius:7px;background:#d2d2d7;
+    left:50%;transform:translateX(-50%);transition:width .3s ease;
+  }
+  .int-dot{position:absolute;top:21px;left:50%;width:8px;height:8px;border-radius:50%;background:#1d1d1f;transform:translateX(-50%)}
+  .int-lab{position:absolute;top:40px;left:50%;transform:translateX(-50%);font-size:12.5px;color:var(--grey);white-space:nowrap}
+  .int-note{font-size:12.5px;color:var(--faint);margin:10px 0 0}
+
+  /* faq */
+  .faq{border-top:1px solid #e8e8ed}
+  .faq details{border-bottom:1px solid #e8e8ed}
+  .faq summary{
+    cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;
+    padding:22px 0;font-size:19px;font-weight:600;letter-spacing:-.01em;min-height:44px;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary .chev-icon{color:var(--grey);font-size:17px;transition:transform .25s ease;flex:none}
+  .faq details[open] summary .chev-icon{transform:rotate(180deg)}
+  .faq .a{color:var(--grey);margin:0;padding:0 0 24px;max-width:44em;line-height:1.6}
+  .faq .a strong{color:var(--ink);font-weight:600}
+
+  /* sticky mobile bar */
+  .bar{
+    position:fixed;left:0;right:0;bottom:0;z-index:40;
+    padding:10px 16px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    background:rgba(251,251,253,.85);
+    -webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);
+    border-top:1px solid rgba(0,0,0,.08);
+    display:grid;grid-template-columns:1.3fr 1fr;gap:12px;align-items:center;
+  }
+  .bar .pill{min-height:48px;font-size:16px;padding:11px 18px}
+  .bar .wa{text-align:center;font-size:16px;padding:12px 6px;min-height:48px;display:flex;align-items:center;justify-content:center}
+  @media(min-width:760px){.bar{display:none}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Navegação principal">
+  <div class="nav-in">
+    <a class="logo" href="#topo"><span class="code">&lt;/&gt;</span> Gonaldo</a>
+    <div class="nav-links">
+      <a href="#comecar">Começar</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#metodo">Método</a>
+      <a href="#zonas">Zonas</a>
+      <a href="#contactos">Contactos</a>
+      <a class="nav-cta" href="https://forms.gle/mWjxN8vZLUoq7SUQA" target="_blank" rel="noopener">Pedir orçamento</a>
+    </div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menu">
+      <span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#comecar">Começar</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#metodo">Método</a>
+    <a href="#zonas">Zonas</a>
+    <a href="#contactos">Contactos</a>
+    <a href="https://forms.gle/mWjxN8vZLUoq7SUQA" target="_blank" rel="noopener">Pedir orçamento</a>
+  </div>
+</nav>
+
+<main id="topo">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-top">
+        <h1>Avaliação<br>imobiliária.</h1>
+        <p class="hero-call">Ligue <a href="tel:+351911111679">911 111 679</a>.</p>
+      </div>
+      <p class="hero-sub">Quanto vale o teu imóvel? Os dados respondem. <span class="grey">Sou o Gonaldo Manuel, perito avaliador e engenheiro de dados em Lisboa, Porto, Madeira e Açores. Cruzo escrituras e transações reais com estatística e Machine Learning, para decidires com um número que se consegue explicar.</span></p>
+      <div class="hero-actions">
+        <a class="pill" href="#comecar">Começar em 30 segundos</a>
+        <a class="link chev" href="https://forms.gle/mWjxN8vZLUoq7SUQA" target="_blank" rel="noopener">Pedir orçamento</a>
+      </div>
+      <p class="trust"><span class="stars" aria-hidden="true">★★★★★</span>&nbsp; 5,0 no Google (5 avaliações) · Sem compromisso · Orçamento fechado antes de decidires</p>
+
+      <ul class="proof">
+        <li><span class="big">5,0</span><span class="lab">avaliação no Google, em 5 avaliações de clientes</span></li>
+        <li><span class="big">4 zonas</span><span class="lab">Lisboa, Porto, Madeira e Açores, com processo online</span></li>
+        <li><span class="big">MSc ESAI</span><span class="lab">Mestrado em Avaliação e Gestão de Ativos Imobiliários</span></li>
+        <li><span class="big">Banca + ML</span><span class="lab">Senior Data Engineer / Machine Learning no setor bancário</span></li>
+      </ul>
+
+      <ul class="cats">
+        <li><a href="#servicos">
+          <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="6" y="14" width="40" height="26" rx="4"/><path d="M6 22h40M12 33h10"/></svg>
+          Crédito habitação</a></li>
+        <li><a href="#servicos">
+          <svg viewBox="0 0 52 52" aria-hidden="true"><path d="M10 26 26 11l16 15"/><path d="M15 23v17h22V23"/><path d="M22 40V30h8v10"/></svg>
+          Compra e venda</a></li>
+        <li><a href="#servicos">
+          <svg viewBox="0 0 52 52" aria-hidden="true"><path d="M26 10v30M14 40h24"/><path d="M26 15 14 20m12-5 12 5"/><path d="M8 29l6-9 6 9a7 7 0 0 1-12 0zM32 29l6-9 6 9a7 7 0 0 1-12 0z"/></svg>
+          Partilhas e heranças</a></li>
+        <li><a href="#servicos">
+          <svg viewBox="0 0 52 52" aria-hidden="true"><path d="M15 7h16l7 7v31H15z"/><path d="M31 7v7h7"/><path d="M20 33 33 20"/><circle cx="21" cy="21" r="2.6"/><circle cx="32" cy="32" r="2.6"/></svg>
+          Fiscal e IMI</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- FEATURE -->
+  <div class="feature">
+    <div class="wrap">
+      <div class="feature-card">
+        <div class="feature-txt">
+          <h2>Dados. Modelo.<br>Decisão.</h2>
+          <p>O valor do teu imóvel fundamentado em transações reais, amostra limpa e modelo estatístico — um número que se consegue explicar.</p>
+          <a class="link chev" href="#metodo">Ver o método</a>
+        </div>
+        <figure class="feature-fig">
+          <svg viewBox="0 0 460 300" role="img" aria-label="Gráfico de linha fina: transações reais, linha de tendência e intervalo">
+            <path class="grid" d="M56 70H440M56 130H440M56 190H440"/>
+            <path class="band" d="M66 186 C 170 162, 320 118, 430 72"/>
+            <path class="band" d="M66 240 C 170 216, 320 172, 430 126"/>
+            <path class="axis" d="M56 258V42M56 258H442"/>
+            <g id="heroPts"></g>
+            <path class="fit" d="M66 213 C 140 199, 210 182, 272 162 C 334 142, 390 118, 430 99"/>
+            <text class="chart-lab" x="56" y="30">Transações reais · €/m²</text>
+            <text class="chart-lab" x="56" y="284">área · localização · estado</text>
+          </svg>
+          <figcaption>Esquema ilustrativo do método. Escrituras, não anúncios.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUICK START -->
+  <section class="block" id="comecar">
+    <div class="wrap">
+      <div class="qual">
+        <h2>Começa em 30 segundos.</h2>
+        <p class="sub">Quatro toques e a mensagem sai pronta no WhatsApp, já com o contexto certo. Sem compromisso: primeiro conversamos, depois recebes o orçamento.</p>
+
+        <fieldset class="q-group" data-q="finalidade">
+          <legend>1. Para que precisas da avaliação?</legend>
+          <div class="chips">
+            <button type="button" class="chip" aria-pressed="false">Crédito habitação</button>
+            <button type="button" class="chip" aria-pressed="false">Comprar</button>
+            <button type="button" class="chip" aria-pressed="false">Vender</button>
+            <button type="button" class="chip" aria-pressed="false">Partilha / herança / divórcio</button>
+            <button type="button" class="chip" aria-pressed="false">Fiscal / IMI</button>
+            <button type="button" class="chip" aria-pressed="false">Outro</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="q-group" data-q="zona">
+          <legend>2. Onde fica o imóvel?</legend>
+          <div class="chips">
+            <button type="button" class="chip" aria-pressed="false">Lisboa</button>
+            <button type="button" class="chip" aria-pressed="false">Porto</button>
+            <button type="button" class="chip" aria-pressed="false">Madeira</button>
+            <button type="button" class="chip" aria-pressed="false">Açores</button>
+            <button type="button" class="chip" aria-pressed="false">Outra zona</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="q-group" data-q="tipologia">
+          <legend>3. Que imóvel é?</legend>
+          <div class="chips">
+            <button type="button" class="chip" aria-pressed="false">T0–T1</button>
+            <button type="button" class="chip" aria-pressed="false">T2</button>
+            <button type="button" class="chip" aria-pressed="false">T3</button>
+            <button type="button" class="chip" aria-pressed="false">T4+</button>
+            <button type="button" class="chip" aria-pressed="false">Moradia</button>
+            <button type="button" class="chip" aria-pressed="false">Outro</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="q-group" data-q="urgencia">
+          <legend>4. Qual é a urgência?</legend>
+          <div class="chips">
+            <button type="button" class="chip" aria-pressed="false">Esta semana</button>
+            <button type="button" class="chip" aria-pressed="false">Este mês</button>
+            <button type="button" class="chip" aria-pressed="false">Sem pressa</button>
+          </div>
+        </fieldset>
+
+        <div class="qual-foot">
+          <p class="qual-sum" id="qualSum" aria-live="polite">Escolhe as opções acima e envio-te a mensagem pronta.</p>
+          <a class="pill" id="qualWa" href="https://wa.me/351911111679" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="soft" id="servicos">
+    <div class="wrap">
+      <h2 class="sec">Para que precisas da avaliação?</h2>
+      <p class="sec-sub">Cada finalidade pede um tipo de evidência. Escolhe a tua e fala comigo já com o contexto certo. O orçamento depende do imóvel, da zona e da urgência, e é fechado antes de decidires.</p>
+      <div class="svc-grid">
+        <article class="svc-card">
+          <h3>Crédito habitação e garantia bancária</h3>
+          <p>Avaliação para financiamento, transferência de crédito ou garantia — com fundamentação que o banco consegue seguir.</p>
+          <a class="link chev" href="https://wa.me/351911111679?text=Ol%C3%A1%20Gonaldo%2C%20preciso%20de%20uma%20avalia%C3%A7%C3%A3o%20para%20cr%C3%A9dito%20habita%C3%A7%C3%A3o%20%2F%20garantia%20banc%C3%A1ria." target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </article>
+        <article class="svc-card">
+          <h3>Compra e venda</h3>
+          <p>Vais comprar? Não pagues acima do que as escrituras da zona sustentam. Vais vender? Não deixes dinheiro na mesa por falta de evidência.</p>
+          <a class="link chev" href="https://wa.me/351911111679?text=Ol%C3%A1%20Gonaldo%2C%20preciso%20de%20uma%20avalia%C3%A7%C3%A3o%20para%20compra%20%2F%20venda%20de%20im%C3%B3vel." target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </article>
+        <article class="svc-card">
+          <h3>Partilhas, heranças e divórcio</h3>
+          <p>Um valor neutro e documentado quando várias pessoas precisam de concordar sobre o mesmo imóvel.</p>
+          <a class="link chev" href="https://wa.me/351911111679?text=Ol%C3%A1%20Gonaldo%2C%20preciso%20de%20uma%20avalia%C3%A7%C3%A3o%20para%20partilha%20%2F%20heran%C3%A7a%20%2F%20div%C3%B3rcio." target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </article>
+        <article class="svc-card">
+          <h3>Fiscal e IMI</h3>
+          <p>Suporte técnico para questões fiscais e de IMI, com a evidência de mercado organizada.</p>
+          <a class="link chev" href="https://wa.me/351911111679?text=Ol%C3%A1%20Gonaldo%2C%20preciso%20de%20uma%20avalia%C3%A7%C3%A3o%20para%20fins%20fiscais%20%2F%20IMI." target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="block" id="metodo">
+    <div class="wrap">
+      <h2 class="sec">Quatro passos,<br>todos auditáveis.</h2>
+      <p class="sec-sub">Um preço pedido num anúncio não é um valor. O que conta é o que foi realmente transacionado — e o que os dados dizem depois de tratados.</p>
+      <ol class="steps">
+        <li><span class="n">1</span><h3>Escrituras reais</h3><p>Transações fechadas de imóveis comparáveis na zona. Preços de anúncio são contexto, nunca prova de valor.</p></li>
+        <li><span class="n">2</span><h3>Limpeza da amostra</h3><p>Duplicados, erros de área e valores atípicos saem antes de qualquer cálculo. Ruído fora, sinal dentro.</p></li>
+        <li><span class="n">3</span><h3>Modelo estatístico e ML</h3><p>Área, localização, tipologia e estado pesados contra os dados — o rigor de Data Science aplicado à avaliação.</p></li>
+        <li><span class="n">4</span><h3>Valor fundamentado</h3><p>A conclusão chega com a evidência ao lado: amostra, ajustes e leitura do modelo, do princípio ao fim.</p></li>
+      </ol>
+
+      <div class="noise">
+        <div>
+          <h3>Preço anunciado ≠ valor</h3>
+          <p>Nos portais, cada anúncio puxa para o seu lado. Com transações reais e a amostra limpa, o ruído cai e aparece a tendência — é aí que o teu imóvel se posiciona.</p>
+          <div class="seg" role="group" aria-label="Comparar amostra">
+            <button type="button" id="btnNoise" aria-pressed="true">Com ruído</button>
+            <button type="button" id="btnClean" aria-pressed="false">Amostra limpa</button>
+          </div>
+          <p class="verdict" id="noiseVerdict">Isto é o portal: pontos por todo o lado, nenhuma conclusão.</p>
+        </div>
+        <figure>
+          <svg id="noiseChart" viewBox="0 0 460 300" role="img" aria-label="Gráfico que compara uma amostra com ruído e uma amostra limpa com linha de tendência">
+            <path class="grid" d="M56 70H440M56 130H440M56 190H440"/>
+            <path class="band" d="M66 192 C 170 168, 320 124, 430 78"/>
+            <path class="band" d="M66 246 C 170 222, 320 178, 430 132"/>
+            <path class="axis" d="M56 258V42M56 258H442"/>
+            <g id="noisePts"></g>
+            <path class="fit" d="M66 219 C 140 205, 210 188, 272 168 C 334 148, 390 124, 430 105"/>
+            <g class="fit-note"><text class="chart-lab" x="352" y="60">tendência</text></g>
+            <text class="chart-lab" x="56" y="30">€/m²</text>
+            <text class="chart-lab" x="56" y="284">imóveis comparáveis</text>
+          </svg>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARISON -->
+  <section class="block">
+    <div class="wrap">
+      <h2 class="sec">Três formas de chegar<br>a um número.</h2>
+      <p class="sec-sub">Só uma delas te diz quanto o mercado realmente pagou por imóveis como o teu.</p>
+      <ul class="compare">
+        <li>
+          <h3>Preço do portal<span class="tag">o que se pede</span></h3>
+          <p>Anúncios mostram expectativas, não transações. O mesmo imóvel pode estar meses à venda acima do valor que alguém aceita pagar.</p>
+        </li>
+        <li>
+          <h3>Opinião rápida<span class="tag">o que se acha</span></h3>
+          <p>Um palpite informado continua a ser um palpite. Sem amostra nem ajustes documentados, ninguém consegue verificar de onde veio o número.</p>
+        </li>
+        <li class="best">
+          <h3>Escrituras + estatística<span class="tag">o que se pagou</span></h3>
+          <p>Transações reais de imóveis comparáveis, amostra limpa de duplicados e valores atípicos, e um modelo que pesa área, localização, tipologia e estado. O resultado vem com a evidência ao lado.</p>
+        </li>
+      </ul>
+
+      <div class="interval">
+        <div>
+          <h3>Mais amostra,<br>menos incerteza.</h3>
+          <p>Um valor sério não é um número solto: é uma estimativa com intervalo. Quanto maior e mais limpa a amostra de comparáveis, mais estreito o intervalo e mais firme a decisão.</p>
+          <label for="sampleRange">Imóveis comparáveis na amostra: <span id="sampleN">30</span></label>
+          <input type="range" id="sampleRange" min="5" max="80" step="1" value="30" />
+        </div>
+        <div>
+          <div class="int-track" aria-hidden="true">
+            <div class="int-band" id="intBand"></div>
+            <div class="int-dot"></div>
+            <span class="int-lab" id="intLab">intervalo de valor</span>
+          </div>
+          <p class="int-note">Esquema ilustrativo: mostra como a incerteza diminui com a amostra. O intervalo do teu imóvel sai dos dados reais da zona.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TYPICAL SITUATIONS -->
+  <section class="block">
+    <div class="wrap">
+      <h2 class="sec">Situações que os dados<br>esclarecem.</h2>
+      <p class="sec-sub">Três casos típicos em que o preço pedido e o valor de mercado contam histórias diferentes.</p>
+      <div class="cases">
+        <article class="case">
+          <p class="eq">preço anunciado ≠ preço de escritura</p>
+          <h3>O imóvel está há meses à venda.</h3>
+          <p>Quando um anúncio não vende, normalmente o mercado já respondeu. Cruzar o preço pedido com transações fechadas na zona mostra onde está o desvio e quanto vale ajustar.</p>
+          <a class="link chev" href="https://wa.me/351911111679?text=Ol%C3%A1%20Gonaldo%2C%20tenho%20um%20im%C3%B3vel%20h%C3%A1%20meses%20%C3%A0%20venda%20e%20quero%20perceber%20o%20valor%20com%20dados." target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </article>
+        <article class="case">
+          <p class="eq">área anunciada ≠ área útil</p>
+          <h3>O €/m² parece bom. Será?</h3>
+          <p>Área bruta, útil, varandas e anexos misturados distorcem qualquer comparação. Antes do modelo, normalizo as áreas para comparares o que é comparável.</p>
+          <a class="link chev" href="https://wa.me/351911111679?text=Ol%C3%A1%20Gonaldo%2C%20quero%20confirmar%20se%20o%20pre%C3%A7o%20por%20m2%20de%20um%20im%C3%B3vel%20faz%20sentido." target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </article>
+        <article class="case">
+          <p class="eq">obra feita ≠ valor somado</p>
+          <h3>Renovei. Vale o que gastei?</h3>
+          <p>Nem sempre: o mercado paga pelo resultado, não pela fatura. Os dados de imóveis renovados na zona dizem quanto da obra o valor realmente absorve.</p>
+          <a class="link chev" href="https://wa.me/351911111679?text=Ol%C3%A1%20Gonaldo%2C%20renovei%20um%20im%C3%B3vel%20e%20quero%20saber%20quanto%20vale%20agora." target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ZONES + ABOUT -->
+  <section class="block" id="zonas">
+    <div class="wrap duo">
+      <div>
+        <h2 class="sec">Onde trabalho</h2>
+        <p class="sec-sub" style="margin-bottom:32px">Sem escritório físico: tudo online, e a visita é ao teu imóvel.</p>
+        <ul class="zone-list">
+          <li><a class="z" href="#lisboa" style="color:var(--ink)">Lisboa</a><span class="note">área metropolitana</span></li>
+          <li><a class="z" href="#porto" style="color:var(--ink)">Porto</a><span class="note">área metropolitana</span></li>
+          <li><a class="z" href="#madeira" style="color:var(--ink)">Madeira</a><span class="note">Funchal e arredores</span></li>
+          <li><a class="z" href="#acores" style="color:var(--ink)">Açores</a><span class="note">Ponta Delgada e arredores</span></li>
+        </ul>
+        <p class="small-note">Outra zona? Pergunta — digo-te com franqueza se consigo ajudar.</p>
+      </div>
+      <div class="about">
+        <h2 class="sec">Engenheiro de dados,<br>perito avaliador.</h2>
+        <p style="margin-top:14px">Sou o <strong>Gonaldo Manuel</strong>. Trabalho em banca como <strong>Senior Data Engineer / Machine Learning</strong> e junto as duas coisas: o rigor da avaliação imobiliária com a disciplina de quem constrói modelos com dados todos os dias.</p>
+        <p>Na prática: menos opinião, mais amostra. Cada valor que entrego vem com o caminho que lá chegou.</p>
+        <ul class="cred">
+          <li><strong>Mestrado</strong> em Avaliação e Gestão de Ativos Imobiliários (ESAI), com mais de 17 artigos na área</li>
+          <li><strong>Certificação REV/TRV</strong> (ANAI/TEGoVA), membro TEGoVA e associado ANAI n.º 1226</li>
+          <li><strong>Data Science, Big Data e ML</strong> aplicados a imóveis e crédito</li>
+          <li>Experiência em <strong>análise e gestão de imóveis</strong> no setor bancário</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCAL ZONES -->
+  <section class="block">
+    <div class="wrap">
+      <h2 class="sec">Avaliação imobiliária,<br>zona a zona.</h2>
+      <p class="sec-sub">Cada mercado tem a sua amostra. O método é o mesmo — escrituras reais, amostra limpa, modelo — mas os comparáveis são sempre os da tua zona.</p>
+      <ul class="local-list">
+        <li id="lisboa">
+          <h3>Perito avaliador em Lisboa<span class="tag">Lisboa e área metropolitana</span></h3>
+          <div>
+            <p>Avaliação imobiliária em Lisboa para crédito habitação, compra e venda, partilhas e heranças. Num mercado com muita oferta anunciada, separo o preço pedido do que as escrituras da zona realmente sustentam.</p>
+            <a class="link chev" href="https://wa.me/351911111679?text=Ol%C3%A1%20Gonaldo%2C%20preciso%20de%20uma%20avalia%C3%A7%C3%A3o%20imobili%C3%A1ria%20em%20Lisboa." target="_blank" rel="noopener">Pedir avaliação em Lisboa</a>
+          </div>
+        </li>
+        <li id="porto">
+          <h3>Avaliação imobiliária no Porto<span class="tag">Porto e área metropolitana</span></h3>
+          <div>
+            <p>Perito avaliador no Porto para financiamento, compra e venda e partilhas. Processo online, visita ao imóvel e amostra de transações comparáveis na zona — não uma média nacional aplicada ao teu caso.</p>
+            <a class="link chev" href="https://wa.me/351911111679?text=Ol%C3%A1%20Gonaldo%2C%20preciso%20de%20uma%20avalia%C3%A7%C3%A3o%20imobili%C3%A1ria%20no%20Porto." target="_blank" rel="noopener">Pedir avaliação no Porto</a>
+          </div>
+        </li>
+        <li id="madeira">
+          <h3>Avaliação imobiliária na Madeira<span class="tag">Funchal e arredores</span></h3>
+          <div>
+            <p>Avaliação de imóveis no Funchal para crédito habitação, compra e venda, heranças e partilhas. Com menos transações do que no continente, a limpeza da amostra e o intervalo de valor contam ainda mais — e vêm explicados.</p>
+            <a class="link chev" href="https://wa.me/351911111679?text=Ol%C3%A1%20Gonaldo%2C%20preciso%20de%20uma%20avalia%C3%A7%C3%A3o%20imobili%C3%A1ria%20na%20Madeira%20%2F%20Funchal." target="_blank" rel="noopener">Pedir avaliação na Madeira</a>
+          </div>
+        </li>
+        <li id="acores">
+          <h3>Avaliação imobiliária nos Açores<span class="tag">Ponta Delgada e arredores</span></h3>
+          <div>
+            <p>Perito avaliador em Ponta Delgada para financiamento, compra e venda e partilhas. Em amostras mais pequenas, trabalho com a incerteza à vista: sabes o que os dados sustentam e onde está a margem.</p>
+            <a class="link chev" href="https://wa.me/351911111679?text=Ol%C3%A1%20Gonaldo%2C%20preciso%20de%20uma%20avalia%C3%A7%C3%A3o%20imobili%C3%A1ria%20nos%20A%C3%A7ores%20%2F%20Ponta%20Delgada." target="_blank" rel="noopener">Pedir avaliação nos Açores</a>
+          </div>
+        </li>
+      </ul>
+      <p class="small-note">Sem escritório físico em nenhuma das zonas: atendimento online e visita ao teu imóvel. <a href="https://forms.gle/mWjxN8vZLUoq7SUQA" target="_blank" rel="noopener">Pedir orçamento</a> ou ligar <a href="tel:+351911111679">911 111 679</a>.</p>
+    </div>
+  </section>
+
+  <!-- START -->
+  <section class="block">
+    <div class="wrap">
+      <h2 class="sec">Três passos até ao orçamento.</h2>
+      <p class="sec-sub">Sem compromisso. Só avanças se fizer sentido para ti.</p>
+      <div class="start">
+        <div class="card"><span class="n">1</span><h3>Conta-me o imóvel</h3><p>Preenche o formulário ou manda mensagem no WhatsApp: zona, tipologia e finalidade da avaliação.</p></div>
+        <div class="card"><span class="n">2</span><h3>Conversamos</h3><p>Confirmo o que é preciso, os documentos úteis e se a avaliação faz sentido para o teu caso.</p></div>
+        <div class="card"><span class="n">3</span><h3>Recebes o orçamento</h3><p>Proposta clara e fechada, antes de decidires. Sem surpresas pelo caminho.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="perguntas">
+    <div class="wrap">
+      <h2 class="sec">Perguntas diretas,<br>respostas diretas.</h2>
+      <p class="sec-sub">O que normalmente me perguntam antes de avançar.</p>
+      <div class="faq">
+        <details>
+          <summary>Quanto custa a avaliação? <span class="chev-icon" aria-hidden="true">⌄</span></summary>
+          <p class="a">Depende do imóvel, da zona, da finalidade e da urgência. Por isso não há tabela aqui: <strong>pedes orçamento e recebes um valor fechado antes de decidires</strong>, sem compromisso e sem surpresas depois.</p>
+        </details>
+        <details>
+          <summary>Serve para o banco? <span class="chev-icon" aria-hidden="true">⌄</span></summary>
+          <p class="a">Depende da finalidade e da entidade. Diz-me para que precisas e, se for o caso, qual o banco: <strong>confirmo o enquadramento certo antes de avançares</strong>, para não pagares por um relatório que não serve ao teu objetivo.</p>
+        </details>
+        <details>
+          <summary>Quanto tempo demora? <span class="chev-icon" aria-hidden="true">⌄</span></summary>
+          <p class="a">O prazo depende da zona, da visita e dos documentos disponíveis. Fica <strong>confirmado no orçamento</strong>, antes de qualquer compromisso. Se tens urgência, diz-me logo na primeira mensagem.</p>
+        </details>
+        <details>
+          <summary>Que documentos devo preparar? <span class="chev-icon" aria-hidden="true">⌄</span></summary>
+          <p class="a">Se tiveres, ajuda: caderneta predial, certidão permanente e plantas. Se não tiveres tudo, <strong>não bloqueia</strong>: vemos o resto na conversa e digo-te exatamente o que falta.</p>
+        </details>
+        <details>
+          <summary>Trabalhas fora de Lisboa? <span class="chev-icon" aria-hidden="true">⌄</span></summary>
+          <p class="a">Sim: <strong>Lisboa, Porto, Madeira e Açores</strong>. O processo é online e a visita é ao teu imóvel. Outra zona? Pergunta e digo-te com franqueza se consigo ajudar.</p>
+        </details>
+        <details>
+          <summary>Procuras um perito avaliador em Lisboa? <span class="chev-icon" aria-hidden="true">⌄</span></summary>
+          <p class="a">Trabalho em <strong>Lisboa e na área metropolitana</strong>, com processo online e visita ao imóvel. Avaliação para crédito habitação, compra e venda, partilhas e heranças, fundamentada em transações reais da zona.</p>
+        </details>
+        <details>
+          <summary>Fazes avaliação imobiliária no Porto? <span class="chev-icon" aria-hidden="true">⌄</span></summary>
+          <p class="a">Sim, no <strong>Porto e na área metropolitana</strong>. O processo é online e a visita é ao teu imóvel, com a amostra construída a partir de escrituras de imóveis comparáveis na zona.</p>
+        </details>
+        <details>
+          <summary>Fazes avaliação imobiliária na Madeira, no Funchal? <span class="chev-icon" aria-hidden="true">⌄</span></summary>
+          <p class="a">Sim, no <strong>Funchal e arredores</strong>. Em mercados com menos transações, a limpeza da amostra e o intervalo de valor contam ainda mais: mostro-te a evidência que sustenta o número.</p>
+        </details>
+        <details>
+          <summary>Fazes avaliação imobiliária nos Açores, em Ponta Delgada? <span class="chev-icon" aria-hidden="true">⌄</span></summary>
+          <p class="a">Sim, em <strong>Ponta Delgada e arredores</strong>. Com amostras mais pequenas, trabalho com o intervalo de incerteza à vista, para decidires sabendo o que os dados sustentam.</p>
+        </details>
+        <details>
+          <summary>E se eu só quiser uma primeira leitura? <span class="chev-icon" aria-hidden="true">⌄</span></summary>
+          <p class="a">Começa pela conversa: conta-me o imóvel e a finalidade no WhatsApp ou no formulário. <strong>Se a avaliação completa não fizer sentido para o teu caso, digo-te.</strong> Só avanças se fizer sentido para ti.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section class="final" id="contactos">
+    <div class="wrap">
+      <h2>Quanto vale, afinal,<br>o teu imóvel?</h2>
+      <p>Não decidas com um palpite. Pede orçamento sem compromisso ou fala comigo diretamente: dados primeiro, decisão depois.</p>
+      <div class="hero-actions">
+        <a class="pill" href="#comecar">Começar em 30 segundos</a>
+        <a class="link chev" href="https://wa.me/351911111679" target="_blank" rel="noopener">WhatsApp · 911 111 679</a>
+      </div>
+      <p class="trust">Preferes formulário? <a href="https://forms.gle/mWjxN8vZLUoq7SUQA" target="_blank" rel="noopener">Pedir orçamento</a> · <a href="mailto:gonaldomichael@gmail.com">gonaldomichael@gmail.com</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-notes">
+      <p>A avaliação fundamenta o valor de mercado com base em evidência de transações; não garante aprovação de crédito nem um preço de transação. A decisão de crédito é do banco e o preço final resulta da negociação.</p>
+      <p>O orçamento depende do imóvel, da zona, da finalidade e da urgência, e é apresentado antes de qualquer compromisso. Os gráficos desta página são esquemas ilustrativos do método.</p>
+      <p>Atendimento online, a partir de Lisboa, com visita ao imóvel nas zonas indicadas.</p>
+    </div>
+
+    <div class="foot-acc">
+      <details>
+        <summary>Serviços <span class="chev-icon" aria-hidden="true">⌄</span></summary>
+        <div class="acc-body">
+          <a href="https://wa.me/351911111679?text=Ol%C3%A1%20Gonaldo%2C%20preciso%20de%20uma%20avalia%C3%A7%C3%A3o%20para%20cr%C3%A9dito%20habita%C3%A7%C3%A3o%20%2F%20garantia%20banc%C3%A1ria." target="_blank" rel="noopener">Crédito habitação e garantia bancária</a>
+          <a href="https://wa.me/351911111679?text=Ol%C3%A1%20Gonaldo%2C%20preciso%20de%20uma%20avalia%C3%A7%C3%A3o%20para%20compra%20%2F%20venda%20de%20im%C3%B3vel." target="_blank" rel="noopener">Compra e venda</a>
+          <a href="https://wa.me/351911111679?text=Ol%C3%A1%20Gonaldo%2C%20preciso%20de%20uma%20avalia%C3%A7%C3%A3o%20para%20partilha%20%2F%20heran%C3%A7a%20%2F%20div%C3%B3rcio." target="_blank" rel="noopener">Partilhas, heranças e divórcio</a>
+          <a href="https://wa.me/351911111679?text=Ol%C3%A1%20Gonaldo%2C%20preciso%20de%20uma%20avalia%C3%A7%C3%A3o%20para%20fins%20fiscais%20%2F%20IMI." target="_blank" rel="noopener">Fiscal e IMI</a>
+          <a href="https://forms.gle/mWjxN8vZLUoq7SUQA" target="_blank" rel="noopener">Pedir orçamento</a>
+        </div>
+      </details>
+      <details>
+        <summary>Método <span class="chev-icon" aria-hidden="true">⌄</span></summary>
+        <div class="acc-body">
+          <p>Escrituras e transações reais de imóveis comparáveis, limpeza estatística da amostra, modelo de Machine Learning sobre os dados tratados e conclusão fundamentada, com a evidência ao lado. O modelo apoia o juízo do perito — não o substitui.</p>
+          <a href="#metodo">Ver o método</a>
+        </div>
+      </details>
+      <details>
+        <summary>Zonas <span class="chev-icon" aria-hidden="true">⌄</span></summary>
+        <div class="acc-body">
+          <a href="#lisboa">Perito avaliador em Lisboa — área metropolitana</a>
+          <a href="#porto">Avaliação imobiliária no Porto — área metropolitana</a>
+          <a href="#madeira">Avaliação imobiliária na Madeira — Funchal e arredores</a>
+          <a href="#acores">Avaliação imobiliária nos Açores — Ponta Delgada e arredores</a>
+        </div>
+      </details>
+      <details>
+        <summary>Perguntas frequentes <span class="chev-icon" aria-hidden="true">⌄</span></summary>
+        <div class="acc-body">
+          <p><strong>Quanto custa?</strong> Depende do imóvel, da zona, da finalidade e da urgência. Pede orçamento e recebes um valor fechado antes de decidires, sem compromisso.</p>
+          <p><strong>Que documentos devo preparar?</strong> Se tiveres, ajuda: caderneta predial, certidão permanente e plantas. Se não tiveres tudo, não bloqueia — vemos o resto na conversa.</p>
+          <p><strong>Trabalhas fora de Lisboa?</strong> Sim: Lisboa, Porto, Madeira e Açores, com processo online e visita ao imóvel.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Contactos <span class="chev-icon" aria-hidden="true">⌄</span></summary>
+        <div class="acc-body">
+          <a href="https://wa.me/351911111679" target="_blank" rel="noopener">WhatsApp · 911 111 679</a>
+          <a href="tel:+351911111679">Telefone · +351 911 111 679</a>
+          <a href="mailto:gonaldomichael@gmail.com">Email · gonaldomichael@gmail.com</a>
+          <a href="https://forms.gle/mWjxN8vZLUoq7SUQA" target="_blank" rel="noopener">Formulário de orçamento</a>
+        </div>
+      </details>
+      <details id="privacidade">
+        <summary>Privacidade <span class="chev-icon" aria-hidden="true">⌄</span></summary>
+        <div class="acc-body">
+          <p>Os dados que partilhares no formulário, no WhatsApp ou por email são usados apenas para responder ao teu pedido e preparar o orçamento. Não são vendidos nem partilhados para fins de marketing de terceiros.</p>
+        </div>
+      </details>
+    </div>
+
+    <p class="foot-contact">Mais formas de contacto: <a href="https://wa.me/351911111679" target="_blank" rel="noopener">fale no WhatsApp</a> ou envie email para <a href="mailto:gonaldomichael@gmail.com">gonaldomichael@gmail.com</a>. Ou ligue <a href="tel:+351911111679">911 111 679</a>.</p>
+
+    <div class="foot-legal">
+      <span>Copyright © 2026 Gonaldo Manuel. Todos os direitos reservados.</span>
+      <span class="links">
+        <a href="#privacidade">Política de Privacidade</a><span class="sep">|</span><a href="#servicos">Serviços</a><span class="sep">|</span><a href="#metodo">Método</a><span class="sep">|</span><a href="#zonas">Zonas</a><span class="sep">|</span><a href="#contactos">Contactos</a>
+      </span>
+      <span>Portugal</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="bar" aria-label="Contacto rápido">
+  <a class="pill" href="https://forms.gle/mWjxN8vZLUoq7SUQA" target="_blank" rel="noopener">Pedir orçamento</a>
+  <a class="wa" href="https://wa.me/351911111679" target="_blank" rel="noopener">WhatsApp</a>
+</nav>
+
+<script>
+(function(){
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg";
+  function rng(seed){ return function(){ seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; }; }
+
+  function scatter(groupId, opts){
+    var g = document.getElementById(groupId); if(!g) return;
+    var rand = rng(opts.seed);
+    for(var i=0;i<opts.n;i++){
+      var x = opts.x0 + rand()*(opts.x1-opts.x0);
+      var t = (x-opts.x0)/(opts.x1-opts.x0);
+      var yLine = opts.y0 + (opts.y1-opts.y0)*t;
+      var spread = opts.spread * (0.55 + rand()*0.9);
+      var y = yLine + (rand()-0.5)*2*spread;
+      var isOut = rand() < opts.outRate;
+      if(isOut){ y = yLine + (rand()<0.5?-1:1)*(opts.spread*2.1 + rand()*44); }
+      y = Math.max(opts.yMin, Math.min(opts.yMax, y));
+      var c = document.createElementNS(NS,"circle");
+      c.setAttribute("cx", x.toFixed(1)); c.setAttribute("cy", y.toFixed(1));
+      c.setAttribute("r", isOut ? 4.2 : (2.4 + rand()*1.4).toFixed(1));
+      c.setAttribute("class", isOut ? "pt out" : "pt");
+      g.appendChild(c);
+    }
+  }
+  scatter("heroPts",  {seed:42, n:54, x0:68, x1:428, y0:213, y1:99,  spread:15, outRate:0.06, yMin:48, yMax:250});
+  scatter("noisePts", {seed:7,  n:68, x0:68, x1:428, y0:219, y1:105, spread:18, outRate:0.24, yMin:50, yMax:250});
+
+  /* mobile menu */
+  var burger = document.getElementById("burger");
+  var menu = document.getElementById("mobileMenu");
+  burger.addEventListener("click", function(){
+    var open = menu.classList.toggle("open");
+    burger.setAttribute("aria-expanded", String(open));
+    burger.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+  });
+  Array.prototype.forEach.call(menu.querySelectorAll("a"), function(a){
+    a.addEventListener("click", function(){
+      menu.classList.remove("open");
+      burger.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  /* noise toggle */
+  var chart = document.getElementById("noiseChart");
+  var btnNoise = document.getElementById("btnNoise");
+  var btnClean = document.getElementById("btnClean");
+  var verdict = document.getElementById("noiseVerdict");
+  function setNoise(clean){
+    chart.classList.toggle("clean", clean);
+    btnNoise.setAttribute("aria-pressed", String(!clean));
+    btnClean.setAttribute("aria-pressed", String(clean));
+    verdict.textContent = clean
+      ? "Isto é a amostra limpa: a tendência aparece — e o teu imóvel posiciona-se nela."
+      : "Isto é o portal: pontos por todo o lado, nenhuma conclusão.";
+  }
+  btnNoise.addEventListener("click", function(){ setNoise(false); });
+  btnClean.addEventListener("click", function(){ setNoise(true); });
+
+  /* quick qualifier: builds the WhatsApp message */
+  var picks = {};
+  var qualSum = document.getElementById("qualSum");
+  var qualWa = document.getElementById("qualWa");
+  var labels = {finalidade:"finalidade", zona:"zona", tipologia:"imóvel", urgencia:"urgência"};
+  function qualUpdate(){
+    var parts = [];
+    ["finalidade","zona","tipologia","urgencia"].forEach(function(k){
+      if(picks[k]) parts.push(labels[k] + ": " + picks[k].toLowerCase());
+    });
+    if(parts.length){
+      qualSum.innerHTML = "A tua mensagem: <strong>" + parts.join(" · ") + "</strong>. Toca em enviar e conversamos.";
+    } else {
+      qualSum.textContent = "Escolhe as opções acima e envio-te a mensagem pronta.";
+    }
+    var msg = "Olá Gonaldo, quero pedir orçamento para uma avaliação imobiliária.";
+    if(picks.finalidade) msg += " Finalidade: " + picks.finalidade.toLowerCase() + ".";
+    if(picks.zona) msg += " Zona: " + picks.zona + ".";
+    if(picks.tipologia) msg += " Imóvel: " + picks.tipologia + ".";
+    if(picks.urgencia) msg += " Urgência: " + picks.urgencia.toLowerCase() + ".";
+    qualWa.href = "https://wa.me/351911111679?text=" + encodeURIComponent(msg);
+  }
+  Array.prototype.forEach.call(document.querySelectorAll(".q-group"), function(group){
+    var key = group.getAttribute("data-q");
+    Array.prototype.forEach.call(group.querySelectorAll(".chip"), function(chip){
+      chip.addEventListener("click", function(){
+        var was = chip.getAttribute("aria-pressed") === "true";
+        Array.prototype.forEach.call(group.querySelectorAll(".chip"), function(c){
+          c.setAttribute("aria-pressed", "false");
+        });
+        if(was){ delete picks[key]; }
+        else { chip.setAttribute("aria-pressed", "true"); picks[key] = chip.textContent.trim(); }
+        qualUpdate();
+      });
+    });
+  });
+  qualUpdate();
+
+  /* interval demo: width shrinks with sample size (illustrative) */
+  var range = document.getElementById("sampleRange");
+  var band = document.getElementById("intBand");
+  var sampleN = document.getElementById("sampleN");
+  var intLab = document.getElementById("intLab");
+  function intUpdate(){
+    var n = parseInt(range.value, 10);
+    var width = Math.max(14, Math.min(92, 210 / Math.sqrt(n)));
+    band.style.width = width.toFixed(0) + "%";
+    sampleN.textContent = String(n);
+    intLab.textContent = n < 15 ? "intervalo largo: pouca certeza"
+      : n < 40 ? "intervalo médio"
+      : "intervalo estreito: decisão mais firme";
+  }
+  range.addEventListener("input", intUpdate);
+  intUpdate();
+})();
+</script>
+</body>
+</html>
