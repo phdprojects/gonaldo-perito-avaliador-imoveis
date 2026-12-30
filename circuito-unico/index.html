@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Circuito Único · Gonaldo Manuel</title>
+<meta name="description" content="Painel de decisão: conteúdo, leads, email, produtos e vendas. Dados agregados.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,Arial,sans-serif;background:#f5f5f7;color:#1d1d1f}
+.wrap{max-width:1120px;margin:auto;padding:28px 18px 60px}
+.brand{text-align:center;font-weight:700;font-size:20px}h1{text-align:center;font-size:clamp(38px,7vw,64px);letter-spacing:-.04em;margin:14px 0 6px;color:#6e6e73}
+.sub{text-align:center;color:#6e6e73;margin:0 0 26px}
+.card{background:#fff;border-radius:28px;padding:24px;box-shadow:0 12px 40px rgba(0,0,0,.08);margin:16px 0}
+.hero{background:linear-gradient(135deg,#fff,#eef2f7);transform-style:preserve-3d;transition:transform .25s}
+.flow{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;font-weight:700}
+.node{background:#1d1d1f;color:#fff;border-radius:999px;padding:10px 16px;cursor:pointer;border:0;font:inherit}
+.node:hover{background:#0066cc}.arrow{color:#86868b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.kpi{background:#fbfbfd;border:1px solid #e8e8ed;border-radius:22px;padding:18px}.kpi b{font-size:34px;letter-spacing:-.03em;display:block}
+.kpi span{color:#6e6e73;font-size:14px}
+.tabs{display:flex;gap:8px;overflow:auto;padding:6px 2px}.tab{border:1px solid #d2d2d7;background:#fff;border-radius:999px;padding:9px 15px;cursor:pointer;font:inherit;white-space:nowrap}
+.tab.on{background:#1d1d1f;color:#fff}.panel{display:none}.panel.on{display:block}
+a{color:#0066cc;text-decoration:none}a:hover{text-decoration:underline}
+.btn{display:inline-block;background:#0071e3;color:#fff!important;border-radius:999px;padding:9px 16px;margin:4px 4px 4px 0}
+.btn.ghost{background:#e8e8ed;color:#1d1d1f!important}
+table{width:100%;border-collapse:collapse}td,th{padding:11px 8px;border-bottom:1px solid #e8e8ed;text-align:left;vertical-align:top}
+input[type=search]{width:100%;padding:13px 16px;border-radius:14px;border:1px solid #d2d2d7;font:inherit;margin-bottom:12px}
+.muted{color:#6e6e73;font-size:14px}.pill{display:inline-block;background:#eef6ff;color:#0066cc;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:600}
+li{margin:9px 0;line-height:1.5}footer{text-align:center;color:#86868b;font-size:13px;margin-top:34px;line-height:1.8}
+svg{width:100%;height:auto}.curve{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 2.4s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.check label{display:block;padding:10px 0;border-bottom:1px solid #eee;cursor:pointer}
+@media(max-width:640px){.card{padding:18px;border-radius:22px}td:nth-child(3){display:none}}
+</style></head><body><div class="wrap">
+<div class="brand">&lt;/&gt; Gonaldo Manuel</div>
+<h1>Circuito Único.</h1>
+<p class="sub">Conteúdo. Lead. Email. Produto. Venda.<br>Dados agregados · atualizado 30/12/2026 · sem dados privados</p>
+
+<section class="card hero" id="hero">
+<div class="flow" id="flow"></div>
+<p class="muted" style="text-align:center" id="flowNote">Toca numa etapa. Cada número tem origem e próxima ação.</p>
+<svg viewBox="0 0 900 220" role="img" aria-label="Curva suave do circuito">
+<path d="M20,180 C180,170 260,120 420,105 S720,55 880,35" fill="none" stroke="#d2d2d7" stroke-width="2" stroke-dasharray="6 8"/>
+<path class="curve" d="M20,185 C200,175 300,135 450,110 S730,70 880,45" fill="none" stroke="#0071e3" stroke-width="4" stroke-linecap="round"/>
+<circle cx="450" cy="110" r="7" fill="#0071e3"/><text x="465" y="105" font-size="16" fill="#6e6e73">decisão com dados</text>
+</svg></section>
+
+<nav class="tabs" id="tabs"></nav>
+
+<section class="panel on" data-p="Hoje"><div class="grid">
+<div class="kpi"><span>A aprovar</span><b>16</b><span>5 comentários + 11 rascunhos</span></div>
+<div class="kpi"><span>Leitores Brevo</span><b>43</b><span>campanha quartas 11:10</span></div>
+<div class="kpi"><span>Produtos</span><b>8</b><span>Hotmart + Gumroad · afiliados 40%</span></div>
+<div class="kpi"><span>Vendas confirmadas</span><b>0</b><span>painéis verificados 30/12</span></div>
+<div class="kpi"><span>Respostas agências</span><b>1 / 10</b><span>cliente 0 · funil a trabalhar</span></div>
+<div class="kpi"><span>INE novembro</span><b>2.257 €/m²</b><span>−1,1% mês · +9,6% ano</span></div>
+</div>
+<div class="card"><h2>Hoje decide</h2><ol>
+<li>Aprovar ou rejeitar os 16 itens. Nada sai sem aprovação exata.</li>
+<li>Primeira campanha Brevo hoje às 11:10 para 43 contactos.</li>
+<li>Links dos posts antigos passam para comentários.</li>
+<li>Medir cliques e vendas, não vaidade.</li></ol>
+<p><a class="btn" href="https://phdprojects.github.io/gonaldo-perito-avaliador-imoveis/">Página avaliação</a>
+<a class="btn ghost" href="https://linktr.ee/gonaldomanuel">Linktree</a></p></div></section>
+
+<section class="panel" data-p="Aprovações"><div class="card"><h2>Fila de aprovação</h2>
+<p class="muted">Só agregados neste painel público. Texto e imagem exatos são mostrados em privado antes de publicar.</p>
+<table><tr><th>Item</th><th>Quantidade</th><th>Estado</th></tr>
+<tr><td>Comentários de valor</td><td>5</td><td><span class="pill">a aprovar</span></td></tr>
+<tr><td>Rascunhos prospeção imóveis</td><td>11</td><td><span class="pill">nada enviado</span></td></tr>
+<tr><td>Posts antigos: link no comentário</td><td>redes + MSc</td><td><span class="pill">em curso</span></td></tr></table>
+<p class="muted">Regra: aprovar não publica daqui. Publicação só depois de ver texto e imagem exatos.</p></div></section>
+
+<section class="panel" data-p="Leads"><div class="card"><h2>Leads avaliação</h2>
+<p><b>Contactos 10 → Respostas 1 → Diagnóstico 1 → Cliente 0</b></p>
+<p class="muted">Conversão de resposta 10%. Próxima ação em cada lead: responder, diagnosticar ou fechar. Sem nomes nem mensagens neste painel.</p>
+<p>Prospeção 29/12: 11 casos Lisboa, Porto, Funchal e Ponta Delgada. Desvio absoluto médio 46,1% face à mediana INE de outubro. Sinal para confirmar com transações reais, não acusação de preço.</p>
+<p><a class="btn" href="https://phdprojects.github.io/gonaldo-perito-avaliador-imoveis/#inscrever">Captar email + PDF</a>
+<a class="btn ghost" href="https://www.instagram.com/phdprojectos/">Instagram avaliação</a></p></div></section>
+
+<section class="panel" data-p="Produtos"><div class="card"><h2>Produtos</h2>
+<input type="search" id="q" placeholder="Procurar produto…" aria-label="Procurar produto">
+<table id="prod"><tr><th>Produto</th><th>Preço</th><th>Comprar</th></tr></table>
+<p class="muted">Afiliados 40%. Vendas confirmadas nos painéis a 30/12: Hotmart 0 · Gumroad 0. Problema atual: prova social e descoberta, não preço.</p></div></section>
+
+<section class="panel" data-p="Conteúdo"><div class="card"><h2>Conteúdo e redes</h2>
+<p>Palavra no comentário → DM → PDF grátis → email → produto. Link no comentário para alcance.</p>
+<p>
+<a class="btn" href="https://www.instagram.com/phdprojectos/">@phdprojectos</a>
+<a class="btn" href="https://www.instagram.com/gonaldophd/">@gonaldophd</a>
+<a class="btn" href="https://www.linkedin.com/company/gonaldo-manuel-perito/">LinkedIn empresa</a>
+<a class="btn" href="https://www.linkedin.com/in/gonaldomanuel/">LinkedIn MSc</a>
+<a class="btn" href="https://www.facebook.com/profile.php?id=100063896951846">Facebook</a>
+<a class="btn" href="https://x.com/gonaldophd">X</a></p>
+<ul><li>Segunda: dor real.</li><li>Quarta: dado estatístico.</li><li>Sexta: PDF grátis por palavra.</li><li>Domingo: oferta produto ou avaliação.</li></ul>
+<p class="muted">Avaliação e dados separados. Sem etiqueta de IA nas imagens. Margens seguras verificadas.</p></div></section>
+
+<section class="panel" data-p="Email"><div class="card"><h2>Email Brevo</h2>
+<div class="grid">
+<div class="kpi"><span>Leitores</span><b>43</b><span>lista limpa 29/12</span></div>
+<div class="kpi"><span>Aberturas boas-vindas</span><b>37,2%</b><span>16 de 43 entregues</span></div>
+<div class="kpi"><span>Cliques</span><b>7,0%</b><span>3 cliques registados</span></div>
+<div class="kpi"><span>Campanha</span><b>Qua 11:10</b><span>3 produtos por email</span></div></div>
+<p>Automação ativa: boas-vindas + PDF «7 sinais» → Estatística → PyTorch → MLOps.</p>
+<p><a class="btn" href="https://phdprojects.github.io/gonaldo-perito-avaliador-imoveis/#inscrever">Inscreva-se</a></p>
+<p class="muted">Número real: 43 leitores. Cresce só quando a lista crescer.</p></div></section>
+
+<section class="panel" data-p="Guia"><div class="card"><h2>Guia rápido</h2>
+<ol><li><b>Hoje:</b> vê os 6 números e decide.</li>
+<li><b>Aprovações:</b> nada publica sem texto e imagem exatos aprovados.</li>
+<li><b>Leads:</b> cada lead tem próxima ação e data.</li>
+<li><b>Produtos:</b> preço, Hotmart e Gumroad num toque.</li>
+<li><b>Conteúdo:</b> palavra no comentário entrega PDF e capta email.</li>
+<li><b>Email:</b> Brevo trabalha sozinho às quartas 11:10.</li></ol>
+<h3>Rotina semanal</h3><div class="check" id="check"></div>
+<p class="muted">Este painel mostra agregados e links diretos. Não substitui Brevo, Hotmart, Gumroad nem redes sociais, e não é tempo real: atualiza após monitorização, publicação ou venda confirmada.</p>
+</div></section>
+
+<footer>Dados. Modelo. Decisão.<br>© 2026 Gonaldo Manuel · Lisboa · Porto · Madeira · Açores</footer>
+</div>
+<script>
+const stages=[["Conteúdo","Posts com dado e palavra no comentário."],["Leads","Resposta e mini-diagnóstico gratuito."],["Emails","43 leitores, automação e campanha semanal."],["Produtos","8 produtos, afiliados 40%."],["Vendas","Medir venda confirmada, não cliques."]];
+const flow=document.getElementById('flow');
+stages.forEach((s,i)=>{const b=document.createElement('button');b.className='node';b.textContent=s[0];
+b.onclick=()=>{document.getElementById('flowNote').textContent=s[0]+': '+s[1];show(s[0]==='Emails'?'Email':s[0]==='Vendas'?'Produtos':s[0])};
+flow.appendChild(b);if(i<stages.length-1){const a=document.createElement('span');a.className='arrow';a.textContent='→';flow.appendChild(a)}});
+const tabs=document.getElementById('tabs');
+function show(name){document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.dataset.p===name));
+document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.textContent===name))}
+["Hoje","Aprovações","Leads","Produtos","Conteúdo","Email","Guia"].forEach((n,i)=>{
+const b=document.createElement('button');b.className='tab'+(i?'':' on');b.textContent=n;b.onclick=()=>show(n);tabs.appendChild(b)});
+const products=[
+["Preço Certo Antes de Anunciar","15,79 € / 14,90 €","https://go.hotmart.com/Q109174110V","https://gonaldomike.gumroad.com/l/xwqld"],
+["Python Dados","14,90 €","https://go.hotmart.com/M109178096X","https://gonaldomike.gumroad.com/l/python-dados"],
+["SQL do Zero","14,90 €","https://hotmart.com/pt-br/marketplace/produtos/hagsxd-sql-do-zero-ldzke/T109181136B","https://gonaldomike.gumroad.com/l/sql-do-zero"],
+["Detetor de Erros Excel","19,91 €","https://go.hotmart.com/A109187331L","https://gonaldomike.gumroad.com/l/detetor-erros-excel"],
+["PyTorch: Dados Tabulares e Risco","19,91 €","https://go.hotmart.com/Y109258494F","https://gonaldomike.gumroad.com/l/pytorch-dados-tabulares-risco"],
+["MLOps: Modelo de Risco em Produção","19,91 €","https://go.hotmart.com/D109260422X","https://gonaldomike.gumroad.com/l/mlops-modelo-risco-producao"],
+["Estatística, Decisão e Incerteza com Python","24,91 €","https://go.hotmart.com/Q109262304J","https://gonaldomike.gumroad.com/l/estatistica-decisao-incerteza-python"],
+["SQL e PySpark: risco de crédito em Databricks","24,91 €","https://go.hotmart.com/K109265105X","https://gonaldomike.gumroad.com/l/sql-pyspark-risco-databricks"]];
+const tbl=document.getElementById('prod');
+function render(q=''){tbl.querySelectorAll('tr:not(:first-child)').forEach(r=>r.remove());
+products.filter(p=>p[0].toLowerCase().includes(q.toLowerCase())).forEach(p=>{
+const tr=document.createElement('tr');
+tr.innerHTML=`<td><b>${p[0]}</b></td><td>${p[1]}</td><td><a href="${p[2]}">Hotmart</a> · <a href="${p[3]}">Gumroad</a></td>`;
+tbl.appendChild(tr)})}
+render();document.getElementById('q').addEventListener('input',e=>render(e.target.value));
+const tasks=["Segunda: publicar dor real","Terça: prospeção imóveis","Quarta: dado + campanha Brevo 11:10","Sexta: PDF grátis por palavra","Domingo: oferta","Diário 09:00: leads, comentários, vendas"];
+const check=document.getElementById('check');
+tasks.forEach((t,i)=>{const l=document.createElement('label');
+l.innerHTML=`<input type="checkbox" data-i="${i}"> ${t}`;
+const box=l.querySelector('input');box.checked=localStorage.getItem('circuito'+i)==='1';
+box.onchange=()=>localStorage.setItem('circuito'+i,box.checked?'1':'0');check.appendChild(l)});
+const hero=document.getElementById('hero');
+hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();
+const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+hero.style.transform=`perspective(900px) rotateY(${x*5}deg) rotateX(${-y*5}deg)`});
+hero.addEventListener('pointerleave',()=>hero.style.transform='');
+</script></body></html>
